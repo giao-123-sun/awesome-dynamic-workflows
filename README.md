@@ -43,6 +43,7 @@ Dynamic workflows decompose complex tasks into manageable phases where agents ru
 - **[Conductor OSS](https://github.com/conductor-oss/conductor)** — Netflix-originated DAG-based workflow engine with dynamic forks, LLM tasks, and MCP tools. `Apache-2.0` `star32k` `Java`
 - **[Orra](https://github.com/orra-dev/orra)** — AI-driven plan generation, durable execution, and automatic service discovery for agent workflows. `MPL-2.0` `star0.2k` `Go`
 - **[Titan Orchestrator](https://github.com/ramn51/titan-orchestrator)** — Zero-dependency distributed orchestrator bridging DevOps pipelines and dynamic agentic AI workflows. `Apache-2.0` `star35` `Go`
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Multi-Agent Frameworks
 
